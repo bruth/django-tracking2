@@ -16,7 +16,7 @@ kwargs = {
     'license': 'BSD',
     'keywords': 'visitor tracking time analytics',
     'url': 'https://github.com/bruth/django-tracking2',
-    'classifiers': [
+    'classi
         'Development Status :: 5 - Production/Stable',
         'Framework :: Django',
         'Intended Audience :: Developers',
